@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Mi Portafolio</title>
+    </head>
+    <body>
+        <header>
+            <h1>Mi Portafolio</h1>
+            <img src="maletin.png" alt="maletin" width="50" height="50" />
+            <h2>Ing. Fernando Galarza</h2>
+            <img
+                src="foto de perfil.jpeg"
+                alt="foto de perfil"
+                width="180"
+                height="240"
+            />
+            <h3>Ingeniero en Sistemas mención en Telemática</h3>
+
+            <nav>
+                <ul>
+                    <li><a href="#about">Acerca de mi</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#skills">Habilidades</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <hr />
+            <section id="about">
+                <h4>Acerca de mi</h4>
+                <p>
+                    Con más de 10 años de experiencia en soporte técnico,
+                    configuración de redes y telecomunicaciones. Especializado
+                    en tecnologías de fibra óptica, radiofrecuencia,
+                    configuración de equipos Huawei, Nokia, Cisco, Mikrotik y
+                    Calix, asi como en administración de redes empresariales.
+                    Destaca mi capacidad de resolución de problemas y habilidad
+                    para trabajar en entornos de alta demanda tecnólogica.
+                    Proactivo, adaptable a nuevas tecnologías y comprometido con
+                    la mejora continua.
+                </p>
+            </section>
+            <hr />
+            <section id="projects">
+                <article>
+                    <h4>Página web Mi Portafolio</h4>
+                    <p>Perfil completo profesional.</p>
+                </article>
+                <article>
+                    <h4>Página web Reseña de Películas</h4>
+                    <p>
+                        Un resumen completo de los diferentes géneros del
+                        septimo arte.
+                    </p>
+                </article>
+                <article>
+                    <h4>Página web reseña de libros</h4>
+                    <p>Autores, Géneros.. todo sobre libros.</p>
+                </article>
+            </section>
+            <section id="skills">
+                <article>
+                    <hr />
+                    <h4>Competencias destacadas</h4>
+
+                    <ul>
+                        <li>
+                            <b>Redes y telecomunicaciones:</b> Configuración y
+                            mantenimiento de redes LAN/WAN, routers, switches,
+                            radio enlaces, sistemas telefónicos.
+                        </li>
+                        <li>
+                            <b>Infraestructura y monitoreo:</b> Administración
+                            de sistemas en plataformas Cisco ACS, Calix,
+                            Mikrotik, monitoreo de enlaces de fibra óptica y
+                            radiofrecuencia.
+                        </li>
+                        <li>
+                            <b>Sistemas operativos y software:</b> Linux(Ubuntu,
+                            Centos, Fedora), Windows Server, Cisco Packet
+                            Tracert, Radio Mobile.
+                        </li>
+                    </ul>
+                </article>
+            </section>
+        </main>
+    </body>
+    <footer>
+        <hr />
+        <h4>Información de Contacto</h4>
+        <ul>
+            <li><b>Email:</b><em> nandofergreen27@gmail.com</em></li>
+            <li><b>Contacto:</b><em> 0983897655</em></li>
+            <li>
+                <b>Facebook:</b>
+                <a
+                    href="https://www.facebook.com/fgalarzabenalcazar"
+                    target="_blank"
+                >
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg"
+                        alt="Facebook Fernando Galarza Benalcazar"
+                        width="30"
+                        height="30"
+                    />
+                </a>
+            </li>
+            <li>
+                <b>Instagram:</b>
+                <a href="https://www.instagram.com/ferduayt" target="_blank">
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+                        alt="Instagram ferduayt"
+                        width="30"
+                        height="30"
+                        style="vertical-align: middle"
+                /></a>
+            </li>
+        </ul>
+        <table>
+            <hr />
+            <h4>Contactame</h4>
+            <tr>
+                <th>
+                    <label for="nombre">Nombre:</label>
+                    <input
+                        type="text"
+                        name="nombre"
+                        id="nombre"
+                        placeholder="Ingresar nombre"
+                    />
+                </th>
+            </tr>
+            <tr>
+                <th>
+                    <label for="contacto">Contacto:</label>
+                    <input
+                        type="text"
+                        id="contacto"
+                        name="contacto"
+                        placeholder="Ingresar telefono"
+                        required
+                    />
+                </th>
+            </tr>
+            <tr>
+                <th>
+                    <label for="email">Email:</label>
+                    <input
+                        type="text"
+                        id="email"
+                        name="email"
+                        placeholder="Ingresar correo"
+                    />
+                </th>
+            </tr>
+            <tr>
+                <th>
+                    <label for="edad">Edad 20-30</label>
+                    <label
+                        ><input type="checkbox" name="edad" value="edad1" />
+                    </label>
+                </th>
+            </tr>
+            <tr>
+                <th>
+                    <label for="edad">Edad 30-40</label>
+                    <label
+                        ><input type="checkbox" name="edad" value="edad2"
+                    /></label>
+                </th>
+            </tr>
+        </table>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+    </footer>
+</html>
